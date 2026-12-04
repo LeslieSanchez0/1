@@ -45,8 +45,6 @@ El valor analógico del potenciómetro ($0-100\%$) clasifica el estado del siste
 ---
 ## Conclusiones
 * La simulación en Wokwi resulta fundamental para validar la lógica algorítmica y la programación basada en eventos no bloqueantes.
-* Lo tqm Wicho, hubo pánico en la práctica, pero se logró :)  , nada se quemó.
-
 
 ---
 
