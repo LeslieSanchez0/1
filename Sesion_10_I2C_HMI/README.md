@@ -66,7 +66,6 @@ Gracias a esta arquitectura:
 ## Conclusiones
 El uso del bus I2C en la Raspberry Pi Pico permitió conectar de forma eficiente la pantalla OLED y los sensores usando solo dos pines (GP4 y GP5). Esto facilitó el desarrollo de una HMI interactiva de tres páginas con navegación por botón y visualización de datos en tiempo real, confirmando la escalabilidad de los sistemas embebidos.
 
-Jiji, este proyecto me gustó bastantito 
 ---
 
 
