@@ -28,5 +28,6 @@ Todo el hardware está basado en la **Raspberry Pi Pico 2 W**, programado en ent
 | **08** | DualCore_Multiarea | Python / C++  | [Ver sesión 08](https://github.com/LeslieSanchez0/1/tree/main/Sesion_08_DualCore_Multiarea) |
 | **09** | UART | Python / C++  | [Ver sesión 09](https://github.com/LeslieSanchez0/1/tree/main/Sesion_09_UART) |
 | **2do Examen** | Sistema de Control Serial Inteligente | Python / C++  | [EXAMEN 2](https://github.com/LeslieSanchez0/1/tree/main/Sesion_09_UART) |
-
+| **10** | I2C_HMI | Python / C++  | [Ver sesión 10](https://github.com/LeslieSanchez0/1/tree/main/Sesion_10_I2C_HMI) |
+| **11** | Smart_WiFi_HMI | Python / C++  | [Ver sesión 11](https://github.com/LeslieSanchez0/1/tree/main/Sesion_11_Smart_WiFi_HMI) |
 *(Nota: Haz clic en los enlaces de la tabla para ver el código, diagramas y videos de cada práctica).*
