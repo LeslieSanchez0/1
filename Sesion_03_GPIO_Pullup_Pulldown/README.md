@@ -74,12 +74,6 @@ Se aplicó el plan de pruebas técnico para validar la seguridad y estabilidad d
 | **Pulsar varias veces** | Mantiene estabilidad del sistema sin cierres o fallos | **PASS** |
 | **Durante el cruce** | Nunca coinciden Auto Verde + Peatón Verde | **PASS**|
 
----
-
-## Problemas Encontrados
-
-1. **No le sé :(:**
-   * *Problema:* Me costó muchísimo trabajo. El problema soy yo :,(
 
 ---
 
