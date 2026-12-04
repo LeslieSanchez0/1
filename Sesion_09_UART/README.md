@@ -77,7 +77,6 @@ Es crucial diferenciar los canales físicos y lógicos de comunicación en la Ra
 ## Conclusiones
 * Se muestra la diferencia entre el canal de depuración USB/REPL y el periférico UART hardware (UART0). Este diferenciador es importante para el diseño de sistemas embebidos donde la consola de desarrollo no debe interferir con la comunicación entre dispositivos.
 
-Saluditos Wichoooo 🦆
 ---
 
 
